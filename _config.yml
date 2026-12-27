@@ -62,17 +62,17 @@ social-network-links:
 
 # If you want your website to generate an RSS feed, provide a description
 # The URL for the feed will be https://<your_website>/feed.xml
-rss-description: "Data science, analytics, machine learning and business intelligence projects using R, Python, Shiny, Pandas and D3."
+rss-description: "Camilo Cabrera writes about data engineering, analytics, automation, and data-driven business decisions."
 
 ###########################
 # --- General options --- #
 ###########################
 
 # Short description of your site (used for SEO + in some footers)
-description: "Web page for people who is looking for someone to execute data science, business intelligence, analytics, dashboards, visualizations projects using R, Python, Shiny, Pandas and D3."
+description: "Camilo Cabrera is a data engineering leader at Nerdy writing about data engineering, analytics, automation, and business impact."
 
 # The keywords to associate with your website, for SEO purposes
-keywords: "analytics, big data, machine learning, deep learning, artificial intelligence, business intelligence, rstats, r, r shiny, shiny apps, r shiny apps, shiny developer, r shiny developer, shiny consultant, python, pandas, dashboards, tableau, consultant, javascript, d3, dc"
+keywords: "data engineering, data pipelines, analytics, data platforms, data quality, automation, robotic process automation, RPA, machine learning, business intelligence"
 
 # Select which social network share links to show in posts
 share-links-active:
