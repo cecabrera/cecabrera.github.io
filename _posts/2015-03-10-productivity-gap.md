@@ -5,6 +5,7 @@ date: '2015-03-10'
 permalink: /blog/productivitygap/
 share-img: "/assets/img/blog/productivitygap/productspace.png"
 published: true
+share-description: "A 2015 thesis paper proposing a systems-dynamics methodology to structure and finance firm-level R&D projects in Colombia."
 tags:
   - English
   - Productivity Gap
@@ -15,14 +16,14 @@ tags:
 ---
 
 > #### Camilo Eduardo Cabrera Garrido – cecabrera55@gmail.com
-##### _Universidad de los Andes, Bogotá, Colombia_.
+##### _Universidad de los Andes, Bogotá, Colombia._
 ###### [Paper]({{ site.url }}/files/blog/productivitygap/Tesis ENG.pdf) written for the Cambridge, Massachusetts Conference.
-###### March 10th 2015. USD/COP = 2,612.
+###### March 10, 2015. USD/COP = 2,612.
 ###### Investigación disponible en [español]({{ site.url }}/files/blog/productivitygap/Tesis ESP.pdf)
 
-ABSTRACT: Colombia needs a productive transformation. It has been proved that the operational way to do it is by investing in Research and Development (R&D) projects at the firm level. Young professionals with a focused training may be converted in the qualified human capital to do such job, working hand by hand with consulting and research groups. This methodology design is proposed as a possible solution for the productivity gap problem in the country by employing young professionals as the necessary human capital capable of transforming positively the productive system, with the support of public and private institutions. 
+ABSTRACT: Colombia needs a productive transformation. It has been proved that the operational way to do it is by investing in Research and Development (R&D) projects at the firm level. Young professionals with a focused training may be converted in the qualified human capital to do such job, working hand by hand with consulting and research groups. This methodology design is proposed as a possible solution for the productivity gap problem in the country by employing young professionals as the necessary human capital capable of transforming positively the productive system, with the support of public and private institutions.
 
-# Table of content
+# Table of Contents
 
 - [1. Introduction](#introduction)
 - [2. Theoretical framework](#framework)
@@ -71,33 +72,33 @@ This applied research work aims to explore the endogenous nature of the low inve
 
 Rather than an econometric model, the R&D is a function of complex variables such as highly skilled human capital, physical capital, the size of enterprises, the mental map of employers, structured projects, inherent times and delays, government incentives, risk and profitability.
 
-Part of the low productivity in countries, especially in Latin America, is due to low investment in R&D (Crespi, Fernández-Arias, & Stein, 2014). There is a huge productivity gap between Latin American countries and the United States; which ends up affecting the lives of millions of people in regard of lower sophisticated jobs and longer working hours (Pages, 2010). A productive transformation is needed and can be pursued through investment in R&D. 
+Part of the low productivity in countries, especially in Latin America, is due to low investment in R&D (Crespi, Fernández-Arias, & Stein, 2014). There is a huge productivity gap between Latin American countries and the United States; which ends up affecting the lives of millions of people in regard of lower sophisticated jobs and longer working hours (Pages, 2010). A productive transformation is needed and can be pursued through investment in R&D.
 
-Therefore, the productive transformation of the Colombian business sector should be seen as a great collective effort to incorporate technical progress in sustainable long term production processes from all firms – large companies and SMEs – by structuring, funding and executing investment projects in R&D focused on closing the productivity gap at the firm level, reaching international standards and moving towards higher technological sophistication. 
+Therefore, the productive transformation of the Colombian business sector should be seen as a great collective effort to incorporate technical progress in sustainable long term production processes from all firms – large companies and SMEs – by structuring, funding and executing investment projects in R&D focused on closing the productivity gap at the firm level, reaching international standards and moving towards higher technological sophistication.
 
 This paper proposes a methodology whose theoretical foundation comes from systems thinking and develops throughout the operational thinking, in order to answer the research question posed: how to close the productivity gap in the manufacturing industry and agriculture business in Colombia?
 
 # 2. Theoretical Framework {#framework}
 
-R&D Investment in Colombia is not just a statistic formula. It is not product of highly correlated variables. It is possible to make a sophisticated econometric model based on data from the Colombian Science and Technology Observatory (OCyT, 2013) and effectively find that the growth rate of investment in R&D is strongly correlated with variables as the budget from the Science, Technology and Innovation Administrative Department (Colciencias), the growth rate of GDP or the profit growth rate of large companies. Consequently, it could be possible to do some practical inferences to justify some policy measures: for example, a significant budget increase to Colciencias or assign to “Science and Technology” 10% of royalties (Ministerio de Educación, 2012). 
+R&D Investment in Colombia is not just a statistic formula. It is not product of highly correlated variables. It is possible to make a sophisticated econometric model based on data from the Colombian Science and Technology Observatory (OCyT, 2013) and effectively find that the growth rate of investment in R&D is strongly correlated with variables as the budget from the Science, Technology and Innovation Administrative Department (Colciencias), the growth rate of GDP or the profit growth rate of large companies. Consequently, it could be possible to do some practical inferences to justify some policy measures: for example, a significant budget increase to Colciencias or assign to “Science and Technology” 10% of royalties (Ministerio de Educación, 2012).
 
-However, in reality, things do not work that way. Investment in R&D in a given year – assuming well calculated – should correspond to the sum of thousands of investment projects actually executed by thousands of traders who took thousands of different decisions aimed at investing capital resources to a wide range of activities – generically packaged and labeled as “Science and Technology” – hoping to recover the investment by far and assuming different levels of risk. 
+However, in reality, things do not work that way. Investment in R&D in a given year – assuming well calculated – should correspond to the sum of thousands of investment projects actually executed by thousands of traders who took thousands of different decisions aimed at investing capital resources to a wide range of activities – generically packaged and labeled as “Science and Technology” – hoping to recover the investment by far and assuming different levels of risk.
 
-Clearly, trying to discover, by analyzing data, a mysterious law hidden in the time series that governs the behavior of the variable in the data for R&D is a lack-of-scientific reasoning, sheltered by a mathematical garb apparently objective and accurate. 
+Clearly, trying to discover, by analyzing data, a mysterious law hidden in the time series that governs the behavior of the variable in the data for R&D is a lack-of-scientific reasoning, sheltered by a mathematical garb apparently objective and accurate.
 
 ## 2.1. Fundamentals of Systems Dynamics {#fundamentals}
 
-A school of modern thought has come to very similar conclusions and has structured them in such way that has been gaining more followers in the most advanced scientific and technological research centers on the world, such as the Massachusetts Institute of Technology (MIT). 
+A school of modern thought has come to very similar conclusions and has structured them in such way that has been gaining more followers in the most advanced scientific and technological research centers on the world, such as the Massachusetts Institute of Technology (MIT).
 
 This is System Dynamics and specifically Operational Thinking; originally proposed in 1993 by Barry Richmond (Richmond, 1993). System Dynamics “is the use of informal mental maps and formal simulation computer-based models to discover and understand the endogenous sources of systems behaviors” (Richardson, 2011). Specifically, Operational Thinking is a skill that can be learned and developed from System Dynamics, and is part of a set of other skills such as dynamic thinking, closed-loop thinking, generic thinking, structural thinking, continuous thinking and scientific thinking (Morecroft, 2007).
 
 ## 2.2. Operational Thinking {#operational-thinking}
 
-This research has been consumed from the perspective of Operational Thinking. This skill allows the performer to see how the world functions and not how it should works based on theories. 
+This research has been consumed from the perspective of Operational Thinking. This skill allows the performer to see how the world functions and not how it should works based on theories.
 
-A classic example to illustrate the contrast between operational and non-operational thinking that Richmond uses is: an economic research article had published the results obtained by a renowned economist based in a sophisticated econometric model to predict milk production in USA. The model incorporated lots of macroeconomic variables connected together by a complex system of equations. However, nowhere appeared cows. 
+A classic example to illustrate the contrast between operational and non-operational thinking that Richmond uses is: an economic research article had published the results obtained by a renowned economist based in a sophisticated econometric model to predict milk production in USA. The model incorporated lots of macroeconomic variables connected together by a complex system of equations. However, nowhere appeared cows.
 
-It is not very difficult to find out that, in the process of milk production, cows are essential. The first thing a researcher trained in operational thinking would have done is to focus precisely on cows: the loops associated with farming and farmers’ decisions, the productivity of each cow, the amount of farmers, their aggregate productivity, etc. 
+It is not very difficult to find out that, in the process of milk production, cows are essential. The first thing a researcher trained in operational thinking would have done is to focus precisely on cows: the loops associated with farming and farmers’ decisions, the productivity of each cow, the amount of farmers, their aggregate productivity, etc.
 
 Operational Thinking provides a solid framework for the analysis of a complex problem such as the performance of investment in R&D in Colombia. It is possible to set the limits of the system, analyze the decision-making process of employers, detect driven or hindered feedback loops, understand the processes of structuring, financing and executing investment projects, analyze the role played by government incentives and interact with the capital market.
 
@@ -105,7 +106,7 @@ As for modelling milk production, cows are essential, to model investment in R&D
 
 ## 2.3. Industrial Engineering: tackling the problem {#industrial-engineering}
 
-“Economist, as social scientists, intend to build theories of socio-economic systems, usually by means of gathering and analyzing data. Engineers, on the other hand, intend to produce designs and solve problems, frequently by mean of models that are built in operational terms. This difference means a very different way of thinking, two different epistemologies” (Olaya, 2012). 
+“Economist, as social scientists, intend to build theories of socio-economic systems, usually by means of gathering and analyzing data. Engineers, on the other hand, intend to produce designs and solve problems, frequently by mean of models that are built in operational terms. This difference means a very different way of thinking, two different epistemologies” (Olaya, 2012).
 
 Consequently, Industrial Engineering (Institute of Industrial Engineers, 2014) must take an active role in finding a business response (at the firm level) to the problem of low productivity (macro and micro) applying advanced techniques such as systems dynamic modelling and strategic modelling based on understanding business dynamics (Sterman, 2000).
 
@@ -139,7 +140,7 @@ Let productivity then be defined as the efficiency of use of productive factors 
 
 The depth diagnosis of the productivity problems in Latin America conducted by researchers from the Interamerican Development Bank (IDB) (Pagés, 2010) (Crespi, Fernández-Arias, & Stein, 2014) leads directly to the concept of the productivity gap.
 
-As there are different productivities, there are different gaps with respect to each one: capital productivity gap, labor productivity gap and total factor productivity (TFP) gap. They are expressed as a relative difference between productivity levels of countries, companies or individuals. 
+As there are different productivities, there are different gaps with respect to each one: capital productivity gap, labor productivity gap and total factor productivity (TFP) gap. They are expressed as a relative difference between productivity levels of countries, companies or individuals.
 
 Overall, the total labor productivity of Colombia related to United States productivity is accounted for approximately 20%. "This means that five workers in Colombia are required to achieve the same level of product that achieves an American worker in one hour" (Consejo Privado de Competitividad, 2007). This trend has continued through the years; in the last 50 years, labor productivity has not exceeded 30% (Mitchell, 2010). Similarly, a large proportion of the population is employed in the informal sector and on average this sector has the lowest productivity of the economy influencing it drastically and negatively (Pagés, 2010).
 
@@ -157,7 +158,7 @@ Increasing productivity means finding better ways to use more physical and human
 
 To measure the productive transformation is possible to use the TFP. In terms of one firm, it can be understood that the growth in revenue is dependent on investments (or changes) in capital and investment in human talent, among other factors. This way, it is possible to keep track and control on how effective is being productive transformation both micro level and macro level.
 
-There is the case study of Continental Europe - Austria, Belgium, France, Germany, Luxembourg and the Netherlands - in the late 90's and 2000's on an actual productive transformation. Since 1970 and even before, this Europe conducted a rapid economic transformation in which went from 73% in labor productivity relative to the United States to even surpass the United States in 1989 until 2008. Given the global development conditions from that time, Continental Europe took almost 20 years (1970-1990) to close the productivity gap by 27 percentage points (Mischke, Regout, & Roxburgh, 2010) and therefore gives a cursory glance about what Latin America would be facing. 
+There is the case study of Continental Europe - Austria, Belgium, France, Germany, Luxembourg and the Netherlands - in the late 90's and 2000's on an actual productive transformation. Since 1970 and even before, this Europe conducted a rapid economic transformation in which went from 73% in labor productivity relative to the United States to even surpass the United States in 1989 until 2008. Given the global development conditions from that time, Continental Europe took almost 20 years (1970-1990) to close the productivity gap by 27 percentage points (Mischke, Regout, & Roxburgh, 2010) and therefore gives a cursory glance about what Latin America would be facing.
 
 ### _3.4.1. Product Space_ {#product-space}
 
@@ -212,20 +213,20 @@ One reason for deepening in terms of productivity - and more specifically in ter
 Furthermore, the individual efforts of this organization are not aligned with obtaining tax benefits associated with investing in R&D working with research groups (see 3.5.2 Tax benefits for R&D in Colombia) and, at the same time, proposes a structured methodology, but untenable for companies.
 
 One of the methods proposed by the PTP, consists on an external consultant expert on productivity working with one selected company. This process of "productive transformation" consumes 80 hours of contracted consulting, costing a total of $18,580,667 COP (7,115 USD proximately) per company: it must contribute 40% of the value and PTP contributes the remaining 60%. That is, every hour of consulting costs, on average, $232,258 COP (89 USD proximately). That investment in money and time does not guarantee a tangible result beyond the "implementation of at least one (1) action of improvement" (PTP, 2013).
- 
+
 Such a process is unsustainable because all the capital invested in consulting can just "improve" the company in a few aspects but does not guarantee a real productive transformation or closing the productivity gap between one company respects to another. At the same time, such cost is not affordable for a small or medium enterprise to pay for expert advice hours necessary to structure, finance and execute a project of productive transformation (Winch & Arthur, 2002).
 
 ### _3.5.2. Tax Benefits for Investment on R&D in Colombia_ {#tax-benefits}
 
 “Persons who invest in projects qualified as research and technological development, according to the criteria and conditions set by the _National Council of Tax Benefits in Science, Technology and Innovation_ (CNBT) shall be entitled to deduct from their tax, one hundred seventy five percent (175%) of the amount invested in such projects in the taxable period in which the investment was made. This deduction may not exceed forty percent (40%) of the liquid income, certain before subtracting the value of the investment” (Congreso de Colombia, 2011) (Translated by Author).
 
-On June 16th, 2011 came into force in Colombia Act 1450, 2011, "by which the National Development Plan 2010-2014 is issued". Article 36 of this law amended Article 158-1 of the Tax Statute changing not only the amount of deduction (increasing the quota deduction of 125% to 175% and net income cap of 20% to 40%), but other issues related to the research groups and their connection with investment projects in scientific research and technological development (Congreso de Colombia, 2011). On December 2014, Act 1739 added “Innovation” to the type of investment projects and stated that investments _could_ (instead of using the word "have") be made through research groups, among others (Congreso de Colombia, 2014). 
+On June 16th, 2011 came into force in Colombia Act 1450, 2011, "by which the National Development Plan 2010-2014 is issued". Article 36 of this law amended Article 158-1 of the Tax Statute changing not only the amount of deduction (increasing the quota deduction of 125% to 175% and net income cap of 20% to 40%), but other issues related to the research groups and their connection with investment projects in scientific research and technological development (Congreso de Colombia, 2011). On December 2014, Act 1739 added “Innovation” to the type of investment projects and stated that investments _could_ (instead of using the word "have") be made through research groups, among others (Congreso de Colombia, 2014).
 
 The receipt of projects is managed through two ways: "convocatoria" or "ventanilla":
 
-* “convocatoria” or call provides a timetable for the publication of projects so that Colciencias starts the rating process, once the period closes. 
+* “convocatoria” or call provides a timetable for the publication of projects so that Colciencias starts the rating process, once the period closes.
 
-* “ventanilla” consists on receiving projects without closing date for receipt, limiting the simultaneous rating of projects. This alternative is opened if "convocatoria" finishes evaluation and there is enough budget to approve new projects. 
+* “ventanilla” consists on receiving projects without closing date for receipt, limiting the simultaneous rating of projects. This alternative is opened if "convocatoria" finishes evaluation and there is enough budget to approve new projects.
 
 When projects are submitted by “convocatoria”, each is evaluated by an expert pair and then all are taken at the same time, to a panel of business and researchers experts who simultaneously approve or disapprove each project in the call. This step is the difference between both modes: in “ventanilla” mode there is no panel of experts because it functions as a _first in, first out_ process. Then, the projects approved go through a Pre-Council consisting of directors in Science and Technology and CNBT delegates. Finally, they turn to CNBT who makes the final decision on which projects and how much amount is approved.
 
@@ -241,7 +242,7 @@ For SMEs, it gets complex. Although the law is in favor of SME projects to acces
 
 ### _3.5.3. Young professionals_ {#young-profesionals}
 
-Young professionals will play a key role solving this issue. Empirical and theoretical documentation support this position. That population segment is considered qualified yet inexperienced human capital due to their no or limited working experience. Accordingly, a good proportion of young people choose to prolong their studies to gain even more knowledge through activities of basic and applied research. Some rather postponing their entry into the labor market and companies hiring them don't know how to fully achieve their productivity potential. 
+Young professionals will play a key role solving this issue. Empirical and theoretical documentation support this position. That population segment is considered qualified yet inexperienced human capital due to their no or limited working experience. Accordingly, a good proportion of young people choose to prolong their studies to gain even more knowledge through activities of basic and applied research. Some rather postponing their entry into the labor market and companies hiring them don't know how to fully achieve their productivity potential.
 
 Colciencias promotes scientific research and technological development through research, innovation, internationalization, social ownership and scholarship calls. There is a scholarship called "young researchers" looking for "strengthen the capacities of National Research Groups entities by supporting young researchers" and has an annual budget of 15.3 billion COP (5.86 million USD) (Colciencias, 2014).
 
@@ -315,7 +316,7 @@ This exercise presents challenges of communication between the manager and the b
 
 3. Firm's insertion into global value chains. By having access to a foreign company with high productivity, the project manager has the ability to connect the businessman with international companies and establish relationships with partners, customers or suppliers.
 
-During this period, the manager would have had the time to start his project based on the immersion at the local company; this would be his principal input for his international immersion as well as for his Master’s thesis: The Productive Transformation (R&D) Investment Project. 
+During this period, the manager would have had the time to start his project based on the immersion at the local company; this would be his principal input for his international immersion as well as for his Master’s thesis: The Productive Transformation (R&D) Investment Project.
 
 ### _4.1.3. International Immersion_ {#international-immersion}
 
@@ -331,7 +332,7 @@ The manager may build then a global perspective on supply chain processes, machi
 
 ### _4.1.4. Finishing the Project Structuration_ {#finishing-structuration}
 
-At this point, the Master studies, the local immersion and the international immersion have allowed the manager to develop expertise that make him a highly skilled human capital to finance and execute his own R&D project. 
+At this point, the Master studies, the local immersion and the international immersion have allowed the manager to develop expertise that make him a highly skilled human capital to finance and execute his own R&D project.
 
 To begin this stage, the structured project must have information that involves closing the productivity gap, competitive intelligence and sustainable technological, social, environmental and financial strategies. As for the gap in productivity, the manager, through its international previous experiences and throughout his working experience in the local enterprise, has earned enough parameters to generate implementation strategies of equipment (technology), personal (training), work environment, leadership and teamwork, among others; plus the productivity indicators measured by him in both companies - as monetary units produced per worker or return on investment in CAPEX (capital investment expenditures or capital), among others.
 
@@ -357,7 +358,7 @@ This Methodology proposes to reinvest a proportion of each project once financed
 
 * To reinvest in training new project managers.
 
-* To ensure program’s long-term sustainability. 
+* To ensure program’s long-term sustainability.
 
 The plan would be to generate a horizontal "loan" between projects, so that it secures future funding for new projects in the structuring phase; which is a bottleneck in the current organization of private investment in R&D in Colombia. For example, Project 1 has just been funded with two million dollars and 1% of this money (20 000 USD) would be invested in structuring Project 2. Once financed Project 2 after CNBT approval and capital market funding, 1% of this money would go to pay Project 1’s "loan" during structuring; and another 1% would go to structure a new Project 3.
 
@@ -409,9 +410,9 @@ Before showing the results obtained by the baseline scenario analyzed, the reade
 
 ## 5.2. Baseline scenario {#baseline-scenario}
 
-With initial parameters stated by a baseline scenario, a simulation model for 10 years was run. The simulation was programmed to stop each year and thus have the possibility to take decisions in regard to invest on new projects/ consultants or recruit new (or more) project managers each month. 
+With initial parameters stated by a baseline scenario, a simulation model for 10 years was run. The simulation was programmed to stop each year and thus have the possibility to take decisions in regard to invest on new projects/ consultants or recruit new (or more) project managers each month.
 
-Changing the recruitment rate throughout years, at the end of year 10, 6,045 project managers were working: 1600 in structuration, 686 in funding and 3759 in execution. This results in a total of 5079 productive transformation projects; which means a positive impact for more than 5,000 companies in the real sector and sustained R&D for the Colombian economy. At the end, the fund (where the money is deposited) reaches values of 51,412 USD (return on the initial investment (51-1.8) / 1.8 = 2740%) and investment in R&D for the country totaled 4.86 billion USD. Results may vary depending on parameters and decisions taken during simulation. 
+Changing the recruitment rate throughout years, at the end of year 10, 6,045 project managers were working: 1600 in structuration, 686 in funding and 3759 in execution. This results in a total of 5079 productive transformation projects; which means a positive impact for more than 5,000 companies in the real sector and sustained R&D for the Colombian economy. At the end, the fund (where the money is deposited) reaches values of 51,412 USD (return on the initial investment (51-1.8) / 1.8 = 2740%) and investment in R&D for the country totaled 4.86 billion USD. Results may vary depending on parameters and decisions taken during simulation.
 
 ## 5.3. Sensibility Analysis {#sensibility-analysis}
 

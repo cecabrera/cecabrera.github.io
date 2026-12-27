@@ -5,6 +5,8 @@ date: '2026-04-23'
 permalink: /blog/productivitygap-revisited/
 share-img: "/assets/img/blog/productivitygap/productspace.png"
 published: true
+share-title: "Closing Colombia’s Productivity Gap: An Updated R&D Methodology"
+share-description: "A 2026 reassessment of a 2015 proposal for structuring firm-level R&D projects in Colombia, with updated policy and productivity context."
 tags:
   - English
   - Productivity Gap
@@ -24,7 +26,7 @@ tags:
 
 ABSTRACT: In March 2015 I published a master's-thesis-length argument proposing that Colombia could close its productivity gap by massively structuring R&D investment projects at the firm level, using young professionals and a dedicated institutional architecture. Eleven years later, some of the diagnosis still holds almost word for word, other parts have aged poorly, and a whole new set of levers — OECD membership, AI, bioeconomy, the royalties-for-science reform, the 2022 tax reform — did not exist (or were marginal) when the paper was written. This companion post revisits the original methodology with 2025–2026 data and proposes an updated blueprint.
 
-# Table of content
+# Table of Contents
 
 - [1. Why a companion note?](#why)
 - [2. What the 2015 paper got right](#right)
