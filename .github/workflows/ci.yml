@@ -4,16 +4,19 @@ jobs:
   build:
     name: Build Jekyll
     runs-on: ubuntu-latest
+    env:
+      BUNDLE_GEMFILE: Gemfile
     steps:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
-          bundler-cache: true
-          bundler: 2.5.23
-          working-directory: .
+          bundler: '2.5.23'
       - name: Install dependencies
-        run: bundle exec appraisal install
+        run: |
+          bundle config set frozen false
+          bundle _2.5.23_ install
+          bundle _2.5.23_ exec appraisal install
       - name: Setup Pages
         id: configure-pages
         uses: actions/configure-pages@v5
@@ -24,6 +27,6 @@ jobs:
       - name: Build site
         env:
           JEKYLL_ENV: production
-        run: bundle exec appraisal jekyll build --future --config _config_ci.yml,_config.yml
+        run: bundle _2.5.23_ exec appraisal jekyll build --future --config _config_ci.yml,_config.yml
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
