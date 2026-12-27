@@ -4,6 +4,7 @@ layout: post
 date: '2017-07-27'
 permalink: /blog/setup-dkan-digitalocean/
 published: true
+share-description: "Historical 2017 DKAN setup notes for Ubuntu 14.04. These instructions are obsolete and should not be used to deploy a current public server."
 share-img: "/assets/img/blog/portaldatos/opendata_graph_PC.png"
 tags:
 - Español
@@ -17,15 +18,17 @@ tags:
 - Apache2
 ---
 
+> **Aviso de archivo histórico (2017):** esta guía usa Ubuntu 14.04, Drupal 7, componentes y comandos que ya no son adecuados para una instalación actual. No la ejecutes en un servidor público. Las credenciales y permisos inseguros que aparecían en la versión original se han retirado.
+
 > Si necesitas ayuda configurando tu propia plataforma de datos abiertos, un acompañamiento detallado de estas instrucciones, o solo consultoría en general sobre análisis de datos, estaremos a disposición para ofrecerte este [servicio]({{ site.url }}/aboutme/#contact).
 
-Si has buscado en internet y no has hallado la forma de configurar tu propia plataforma de publicación, análisis y visualización de datos abiertos, [DigitalOcean](https://m.do.co/c/b8c84bc5d55a) (DO) y [DKAN](http://getdkan.com/) son un buen primer paso para configurarla. Por ejemplo, el [Portal de datos abiertos GANA de la Gobernación de Nariño](https://datos.narino.gov.co/) fue configurado utilizando DKAN como plataforma de publicación de datos.
+Si has buscado en internet y no has hallado la forma de configurar tu propia plataforma de publicación, análisis y visualización de datos abiertos, [DigitalOcean](https://m.do.co/c/b8c84bc5d55a) (DO) y [DKAN](https://getdkan.com/) fueron las herramientas usadas en esta guía histórica; no implica que sean una recomendación vigente. Por ejemplo, el [Portal de datos abiertos GANA de la Gobernación de Nariño](https://datos.narino.gov.co/) fue configurado utilizando DKAN como plataforma de publicación de datos.
 
-DigitalOcean provee servidores virtuales privados "en la nube" llamados *droplets*. Por *$5 dólares al mes* puedes tener tu propio servidor para alojar en él lo que quieras y acceder a él donde quieras. Utiliza mi [link de referidos](https://m.do.co/c/b8c84bc5d55a) para obtener $10 dolares en crédito, suficientes para mantener un servidor con DKAN durante un mes.
+DigitalOcean provee servidores virtuales privados "en la nube" llamados *droplets*. **Los precios y créditos que aparecen en esta sección corresponden a 2017 y ya no deben tomarse como tarifas actuales.** El enlace de referidos se conserva solo como referencia histórica.
 
-[DKAN](http://getdkan.com/) es una plataforma para publicar, contar historias y graficar datos abiertos. Es un proyecto de código abierto basado en Drupal y liderado por [Granicus](https://granicus.com/). Puede instalarse y publicarse en un droplet (recuerda: droplet = tu máquina/servidor en la nube) de DO.
+[DKAN](https://getdkan.com/) es una plataforma para publicar, contar historias y graficar datos abiertos. Es un proyecto de código abierto basado en Drupal y liderado por [Granicus](https://granicus.com/). Puede instalarse y publicarse en un droplet (recuerda: droplet = tu máquina/servidor en la nube) de DO.
 
-Este blog cubrirá la instalación y configuración de un portal de datos abiertos usando DKAN en un servidor Ubuntu 14.04.05 x64 (Linux) con el fin de apoyar entidades gubernamentales, ONG's y personas naturales en su compromiso de publicar datos abiertos.
+Este blog cubrirá la instalación y configuración de un portal de datos abiertos usando DKAN en un servidor Ubuntu 14.04.05 x64 (Linux; versión histórica sin soporte) con el fin de apoyar entidades gubernamentales, ONG's y personas naturales en su compromiso de publicar datos abiertos.
 
 # Tabla de Contenidos
 
@@ -45,7 +48,7 @@ Este blog cubrirá la instalación y configuración de un portal de datos abiert
 - [Paso 11: Instala el DKAN](#instala-dkan)
 - [Paso 12: Actualiza los módulos de DKAN](#actualiza-dkan)
 - [Paso 13: Cambia los permisos](#cambia-permisos)
-- [Recursos](#recursos)
+- [Recursos históricos](#recursos)
 - [Exoneración de responsabilidades](#exoneracion)
 
 
@@ -55,13 +58,13 @@ Ve a [DigitalOcean](https://m.do.co/c/b8c84bc5d55a) (¡usa este link para obtene
 
 # Paso 2: Crea tu propio droplet {#crea-droplet}
 
-Configurar tu propia máquina es tan sencillo que ni siquiera necesitas mis instrucciones. Dale click en el botón "Create Droplet" y escoge tu configuración. Para DKAN, es recomendable utilizar la máquina de mínimo 1 GB de RAM, es decir la de 10 dólares. La ubicación de tu servidor también es relativa, en este ejemplo se escogió San Francisco. En cuanto al sistema operativo prefiero utilizar Ubuntu 14.04.05 x64. Te recomiendo agregar una [llave SSH](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-digitalocean-droplets) en el último paso si sabes cómo hacerlo. Sino, encuentra un tutorial [aquí](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-putty-on-digitalocean-droplets-windows-users) o procede sin la llave SSH. 
+Configurar tu propia máquina es tan sencillo que ni siquiera necesitas mis instrucciones. Dale click en el botón "Create Droplet" y escoge tu configuración. La configuración y los precios descritos en este paso corresponden a 2017 y ya no son una recomendación vigente. La ubicación de tu servidor también es relativa, en este ejemplo se escogió San Francisco. En cuanto al sistema operativo prefiero utilizar Ubuntu 14.04.05 x64. Te recomiendo agregar una [llave SSH](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-digitalocean-droplets) en el último paso si sabes cómo hacerlo. Sino, encuentra un tutorial [aquí](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-putty-on-digitalocean-droplets-windows-users) o procede sin la llave SSH.
 
 *Nota: los siguientes pasos asumen que estarás usando las mismas configuraciones del servidor recomendadas. Si escogiste una configuración diferente, las instrucciones en general aplicarán. Sin embargo, algunos comandos específicos o URLs podrían requerir cambios.*
 
-La explicación de cómo configurar tu propio servidor en DO está también en inglés gracias a un tutorial de Dean Attali sobre [cómo crear tu propio servidor  Shiny Server](http://deanattali.com/2015/05/09/setup-rstudio-shiny-server-digital-ocean/). A continuación los pasos previamente descritos:
+La explicación de cómo configurar tu propio servidor en DO está también en inglés gracias a un tutorial de Dean Attali sobre [cómo crear tu propio servidor  Shiny Server](https://deanattali.com/2015/05/09/setup-rstudio-shiny-server-digital-ocean/). A continuación los pasos previamente descritos:
 
-[![Crear droplet](http://deanattali.com/img/blog/digital-ocean/do-create.gif)](http://deanattali.com/img/blog/digital-ocean/do-create.gif)
+[![Crear droplet](https://deanattali.com/img/blog/digital-ocean/do-create.gif)](https://deanattali.com/img/blog/digital-ocean/do-create.gif)
 
 # Paso 3: Loggeate en tu propio servidor {#loggeate}
 
@@ -71,7 +74,7 @@ Una opción para iniciar sesión en tu droplet es a través de la pestaña "Acce
 
 Deberías ser saludado con un mensaje de bienvenida que debería verse así:
 
-[![Ventana de inicio de sesión](http://deanattali.com/img/blog/digital-ocean/login.png)](http://deanattali.com/img/blog/digital-ocean/login.png)
+[![Ventana de inicio de sesión](https://deanattali.com/img/blog/digital-ocean/login.png)](https://deanattali.com/img/blog/digital-ocean/login.png)
 
 # Paso 4: Asegúrate de no estar usando el usuario root {#usuario-root}
 
@@ -101,7 +104,7 @@ Ahora que estás usando tu usuario, aumentamos los niveles de seguridad de tu pl
 
 # Paso 6: Accede a tu servidor desde un navegador {#accede-navegador}
 
-En estos momentos si visitas `http://123.123.1.2` en un navegador, encontrarás algo parecido a "Error: página no disponible". Vamos a habilitar el servicio de páginas web de Apache2. 
+En estos momentos si visitas `http://123.123.1.2` en un navegador, encontrarás algo parecido a "Error: página no disponible". Vamos a habilitar el servicio de páginas web de Apache2.
 
 ~~~
 sudo apt-get update
@@ -127,8 +130,8 @@ sudo service apache2 start
 
 DKAN viene con una distribución core de Drupal. Esto quiere decir que con instalar DKAN se instala Drupal. Para correrlo, es necesario primero tener 1 sistema operativo y 3 softwares catalogados como [LAMP](https://clients.javapipe.com/knowledgebase/133/Installing-Apache-MySQL-PHP-LAMP-on-Ubuntu-1404.html) (Linux, Apache2, MySQL y PHP). Usaremos 1 software adicional para descargar DKAN llamado Git. Tendremos entonces 5 conceptos:
 
-1. __Linux__ es la base en la que corre nuestro sistema operativo Ubuntu 14.04.05 x64. Ya está. 
-2. __Apache2__ es un software que habilita ver el contenido de un servidor desde el navegador. 
+1. __Linux__ es la base en la que corre nuestro sistema operativo Ubuntu 14.04.05 x64. Ya está.
+2. __Apache2__ es un software que habilita ver el contenido de un servidor desde el navegador.
 3. __MySQL__ es un software (motor) de base de datos y servirá para almacenar [datos estructurados](http://smarterworkspaces.kyocera.es/blog/diferencia-datos-estructurados-no-estructurados/) de la plataforma.
 4. __PHP__ es un [lenguaje de programación](http://php.net/manual/en/intro-whatis.php) diseñado y usado especialmente para ejecutar, desde el servidor, código embebido en archivos HTML.
 5. __Git__ es un software para controlar y versionar código. Lo usaremos únicamente para descargar DKAN desde una carpeta pública en Github. Conoce más sobre GitHub [aquí]({{ site.url }}/2017-05-14-github-red-social-meritocracia/).
@@ -148,7 +151,7 @@ Durante la instalación de MySQL, digita la contraseña que quieras usar para el
 
 # Paso 8: Configura MySQL y Apache2 {#configura-LAMP}
 
-Luego de instalar LAMP y Git, configuramos MySQL y Apache2. 
+Luego de instalar LAMP y Git, configuramos MySQL y Apache2.
 
 ## Paso 8.1: MySQL {#configura-mysql}
 
@@ -168,8 +171,9 @@ mysql -u root -p
 # En MySQL, creamos la base de datos dkan
 CREATE DATABASE dkan;
 
-# Creamos el usuario "dkan" con su respectiva contraseña "password123"
-CREATE USER dkan@localhost IDENTIFIED BY 'password123';
+# Usa un secreto único gestionado fuera del historial de shell y del control de versiones.
+# Ejemplo (reemplaza el marcador antes de ejecutar):
+CREATE USER 'dkan'@'localhost' IDENTIFIED BY '<reemplaza-por-un-secreto-unico>';
 
 # Habilitamos los permisos necesarios para el usuario en la base de datos
 GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,INDEX,ALTER,CREATE TEMPORARY TABLES,LOCK TABLES ON dkan.* TO dkan@localhost;
@@ -191,7 +195,7 @@ sudo nano /etc/apache2/mods-enabled/dir.conf
 
 El texto debería verse así: `DirectoryIndex index.php index.html index.cgi index.pl index.xhtml index.htm`. Para  guardar y salir, se oprime la secuencia de comandos: `Control (Command) + X`, `Y` y `Enter`.
 
-Como buena práctica, se recomienda editar el archivo `php.ini` de la ruta `/etc/php5/apache2/php.ini` para que limite código php y también la apertura de archivos desde una URL. 
+Como buena práctica, se recomienda editar el archivo `php.ini` de la ruta `/etc/php5/apache2/php.ini` para que limite código php y también la apertura de archivos desde una URL.
 
 ~~~
 sudo nano /etc/php5/apache2/php.ini
@@ -234,7 +238,7 @@ sudo git clone --branch master https://github.com/nuams/dkan-drops-7.git dkan
 sudo cp -a dkan/. /var/www/html/
 ~~~
 
-Abre tu dirección `123.123.1.2`. Ya puedes ver que DKAN está listo para ser instalado en inglés. 
+Abre tu dirección `123.123.1.2`. Ya puedes ver que DKAN está listo para ser instalado en inglés.
 
 # Paso 10: Prepara la instalación del DKAN {#prepara-dkan}
 
@@ -244,28 +248,28 @@ Abre tu dirección `123.123.1.2`. Ya puedes ver que DKAN está listo para ser in
   </a>
 </div>
 
-Si te apresuraste a instalar el DKAN, te habrás dado cuenta que aún faltan pasos por hacer: 
+Si te apresuraste a instalar el DKAN, te habrás dado cuenta que aún faltan pasos por hacer:
 
 - Descargar el paquete de instalación en español
 
 ~~~
 sudo mkdir /var/www/html/profiles/dkan/translations
-sudo wget -O /var/www/html/profiles/dkan/translations/drupal-7.56.es.po http://ftp.drupal.org/files/translations/7.x/drupal/drupal-7.56.es.po
+sudo wget -O /var/www/html/profiles/dkan/translations/drupal-7.56.es.po https://ftp.drupal.org/files/translations/7.x/drupal/drupal-7.56.es.po
 ~~~
 
 - Copiar el archivo de configuración por defecto de Drupal: `sudo cp /var/www/html/sites/default/default.settings.php /var/www/html/sites/default/settings.php`.
 
-- Cambiar los permisos de la carpeta "default" para que DKAN tenga los permisos de lectura, escritura y ejecución necesarios para instalar la plataforma en el servidor: `sudo chmod 777 -R /var/www/html/sites/default`. Se modificarán más adelante.
+- La guía original proponía permisos amplios para completar la instalación. Se retiró ese comando porque `chmod 777` expone archivos sensibles; no lo uses.
 
 Refresca tu página desde el navegador y verás la opción de instalación en español. Procede con la instalación.
 
 # Paso 11: Instala el DKAN {#instala-dkan}
 
-Un vez carga la página y la instalación inicia, ingresamos los parámetros de la base de datos que configuramos antes.
+Una vez que carga la página y la instalación inicia, ingresamos los parámetros de la base de datos que configuramos antes.
 
 - Base de datos: `dkan`
 - Usuario: `dkan`
-- Contraseña: `password123`
+- Contraseña: la contraseña única que configuraste para el usuario de la base de datos (no la guardes en el repositorio).
 
 <div style="text-align:center;">
   <a>
@@ -275,7 +279,7 @@ Un vez carga la página y la instalación inicia, ingresamos los parámetros de 
 
 Click en "Guardar y Continuar".
 
-Digita la información de tu sitio web. El _Nombre del sitio_ va a ser el que aparece en la pestaña de tu navegador cuando cargue la página. Asegúrate de pasar también un correo electrónico válido. 
+Digita la información de tu sitio web. El _Nombre del sitio_ va a ser el que aparece en la pestaña de tu navegador cuando cargue la página. Asegúrate de pasar también un correo electrónico válido.
 
 <div style="text-align:center;">
   <a>
@@ -283,7 +287,7 @@ Digita la información de tu sitio web. El _Nombre del sitio_ va a ser el que ap
   </a>
 </div>
 
-Continúa con la creación del usuario y contraseña del administrador de la plataforma y finaliza la instalacion. 
+Continúa con la creación del usuario y contraseña del administrador de la plataforma y finaliza la instalacion.
 
 # Paso 12: Actualiza los módulos de DKAN {#actualiza-dkan}
 
@@ -293,43 +297,34 @@ Continúa con la creación del usuario y contraseña del administrador de la pla
   </a>
 </div>
 
-Revisa si hay módulos por actualizar. Estos aparecen en `http://123.123.1.2/admin/reports/updates/update`. Para realizar actualizaciones de módulos existen varias altenartivas, encontré tres: 
+Revisa si hay módulos por actualizar. Estos aparecen en `http://123.123.1.2/admin/reports/updates/update`. Para realizar actualizaciones de módulos existen varias alternativas, encontré tres:
 
 1. Conexión FTP o SSH desde la plataforma al mismo servidor. Esta alternativa implicaría ingresar las credenciales de acceso al servidor desde el navegador; haciéndolo vulnerable a ataques. Además, en nuestra configuración inicial restringimos por seguridad el acceso a la plataforma a través de nombres de usuario y contraseñas.
-2. Colocar manualmente cada actualización en la carpeta `/sites/all/modules/` en el servidor. Según la documentación de DKAN, la plataforma primero leerá los módulos en esta carpeta y luego procederá a utilizar los módulos de la instalación. Esto implica riesgos asociados a la manipulación manual de módulos en el servidor desde las linea de comando.
-3. Según [esta](https://www.drupal.org/node/1036494) discusión, la forma de automatizar la actualización de módulos desde el navegador, sin digitar credenciales, es cambiando el dueño de la carpeta "sites" y "themes" a Apache2 (`www-data`). 
+2. Colocar manualmente cada actualización en la carpeta `/sites/all/modules/` en el servidor. Según la documentación de DKAN, la plataforma primero leerá los módulos en esta carpeta y luego procederá a utilizar los módulos de la instalación. Esto implica riesgos asociados a la manipulación manual de módulos en el servidor desde las línea de comandos.
+3. Según [esta](https://www.drupal.org/node/1036494) discusión, la forma de automatizar la actualización de módulos desde el navegador, sin digitar credenciales, es cambiando el dueño de la carpeta "sites" y "themes" a Apache2 (`www-data`).
 
-~~~
-sudo chown www-data: /var/www/html/sites/
-sudo chown www-data: /var/www/html/themes/
-
-# En algunos casos hay que aplicar cambios en los permisos de la carpeta "sites"
-sudo chmod 777 -R /var/www/html/sites/
-~~~
+> **Seguridad:** no uses `chmod 777` ni asignes todo el árbol del sitio al usuario web. Esta guía histórica no define permisos seguros para versiones actuales de DKAN/Drupal; consulta la documentación vigente y concede solo los permisos mínimos necesarios.
 
 __¡Cuidado!__ Las actualizaciones de módulos pueden generar cambios en la plataforma que restringen su uso o limitan funcionalidades. Lee _muy bien_ qué cambios se van a ejecutar antes de actualizar la plataforma y asegúrate de [hacerle un backup a tu droplet](https://www.digitalocean.com/community/tutorials/digitalocean-backups-and-snapshots-explained) antes de comenzar.
 
 # Paso 13: Cambia los permisos {#cambia-permisos}
 
-El último paso para no vulnerar la seguridad en tu portal de datos es limitar los permisos de lectura, edición y ejecución en las carpetas que hayas modificado. 
+El cierre del tutorial original trataba de limitar permisos. Por seguridad, no ejecutes sus comandos de permisos: están ligados a Ubuntu 14.04 y Drupal 7, ya obsoletos; usa la guía de hardening de la versión que realmente instales.
 
-~~~
-sudo chmod 744 -R /var/www/html/sites/
-sudo chmod 744 -R /var/www/html/themes/
-~~~
+No ejecutes comandos recursivos de permisos de esta guía. Define permisos por directorio según la versión instalada y el usuario del servicio web.
 
 ¡Eso es todo!
 
-# Recursos {#recursos}
+# Recursos históricos {#recursos}
 
 A continuación una lista de las fuentes bibliográficas.
 
-- [Dean Attali: How to get your very own RStudio Server and Shiny Server with DigitalOcean](http://deanattali.com/2015/05/09/setup-rstudio-shiny-server-digital-ocean/#host-rmd)
+- [Dean Attali: How to get your very own RStudio Server and Shiny Server with DigitalOcean](https://deanattali.com/2015/05/09/setup-rstudio-shiny-server-digital-ocean/#host-rmd)
 - [DigitalOcean: ssh keys](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-putty-on-digitalocean-droplets-windows-users)
 - [Github: Connecting to GitHub with SSH](https://help.github.com/articles/connecting-to-github-with-ssh/)
 - [Media Temple: Using SSH keys on your server](https://mediatemple.net/community/products/dv/204644740/using-ssh-keys-on-your-server)
-- [How to Ubuntu: How to install LAMP on Ubuntu](http://howtoubuntu.org/how-to-install-lamp-on-ubuntu)
-- [DKAN: Installation](http://dkan.readthedocs.io/en/latest/introduction/installation.html)
+- How to Ubuntu: How to install LAMP on Ubuntu (referenced in 2017; link no longer available)
+- [DKAN: Installation](https://dkan.readthedocs.io/en/7.x-1.x/installation/basic.html)
 - [DigitalOcean: How To Install MySQL on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04)
 - [GitHub: DKAN Open Data Portal](https://github.com/NuCivic/dkan)
 - [Drupal: Module installation requires FTP access?](https://www.drupal.org/node/1036494)

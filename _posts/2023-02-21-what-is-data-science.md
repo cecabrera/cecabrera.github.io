@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What is Data Science? 🤔📊💻"
+title: "What Is Data Science? Process, Models, and Applications"
 date: '2023-02-21'
 permalink: /blog/what-is-data-science/
 redirect_from:
@@ -16,10 +16,12 @@ tags:
     - statistics
     - data visualization
     - data analysis
-published: True
+published: true
+share-title: "What Is Data Science? Process, Models, and Applications"
+share-description: "A practical introduction to data science, from data preparation and analysis to model deployment and maintenance."
 ---
 
-In today's digital age, data has become a crucial part of our lives. With the growth of the internet and the proliferation of digital devices, the amount of data being generated every day is staggering. This has led to the emergence of a new field known as data science, which is all about harnessing the power of data to gain insights and make better decisions.
+Data science combines statistics, computing, and subject-matter knowledge to answer questions with data. A typical project defines a decision or question, prepares relevant data, analyzes patterns, evaluates a model or other method, and communicates results with the limits made clear.
 
 ## Defining Data Science 📝
 
@@ -57,7 +59,7 @@ The final step in the data science process is to deploy the model and use it to 
 
 As the amount of data being generated continues to grow, the importance of data science will only increase. New technologies and techniques are emerging all the time, and businesses that are able to stay ahead of the curve will be in the best position to succeed.
 
-One emerging trend in data science is the use of machine learning and artificial intelligence to automate the data analysis process. This involves using algorithms and techniques that can learn from data and make predictions without being explicitly programmed.
+Machine learning can support parts of data analysis, but it does not remove the need to define a useful question, check data quality, evaluate errors, and monitor performance after deployment. The right method may be a statistical model, a descriptive analysis, an experiment, or no model at all.
 
 - "Without data, you're just another person with an opinion." - W. Edwards Deming
 
