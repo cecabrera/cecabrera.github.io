@@ -17,7 +17,7 @@
 
   {%- if network[0] == "email" -%}
   <li class="list-inline-item">
-    <a href="mailto:{{ network[1] }}" title="Email me">
+    <a href="mailto:{{ network[1] }}" title="Email me" data-umami-event="contact_email">
       <span class="fa-stack fa-lg" aria-hidden="true">
         <i class="fas fa-circle fa-stack-2x"></i>
         <i class="fas fa-envelope fa-stack-1x fa-inverse"></i>
@@ -29,7 +29,7 @@
 
   {%- if network[0] == "calendly" -%}
   <li class="list-inline-item">
-    <a href="https://calendly.com/{{ network[1] }}" title="Schedule a meeting with me">
+    <a href="https://calendly.com/{{ network[1] }}" title="Schedule a meeting with me" data-umami-event="contact_calendly">
       <span class="fa-stack fa-lg" aria-hidden="true">
         <i class="fas fa-circle fa-stack-2x"></i>
         <i class="fas fa-calendar-check fa-stack-1x fa-inverse"></i>
@@ -129,7 +129,7 @@
 
   {%- if network[0] == "linkedin" -%}
   <li class="list-inline-item">
-    <a href="https://linkedin.com/in/{{ network[1] }}" title="LinkedIn">
+    <a href="https://linkedin.com/in/{{ network[1] }}" title="LinkedIn" data-umami-event="contact_linkedin">
       <span class="fa-stack fa-lg" aria-hidden="true">
         <i class="fas fa-circle fa-stack-2x"></i>
         <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>

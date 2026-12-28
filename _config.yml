@@ -135,6 +135,10 @@ footer-hover-col: "#0085A1"
 # Kept here for historical reference; migrate to `gtag` above.
 #google_analytics: "UA-96863244-1"
 
+# Self-hosted Umami analytics on hp, proxied by the camicabrera VPS.
+umami_website_id: "7bc5a225-3dbd-495e-8837-14588895815f"
+umami_script_url: "https://stats.camicabrera.com/script.js"
+
 ####################
 # --- Comments --- #
 ####################

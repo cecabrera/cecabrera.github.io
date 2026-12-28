@@ -1,0 +1,3 @@
+{% if site.umami_website_id and site.umami_script_url %}
+<script defer src="{{ site.umami_script_url }}" data-website-id="{{ site.umami_website_id }}"></script>
+{% endif %}
